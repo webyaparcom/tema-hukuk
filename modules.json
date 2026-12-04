@@ -77,7 +77,8 @@
         "vurguBg": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 55%, var(--mx-site-bg, #ffffff))",
         "vurguText": "var(--mx-site-text, #111318)",
         "logoH": "44px",
-        "bgcolor": "var(--mx-site-text, #111318)"
+        "bgcolor": "var(--mx-site-text, #111318)",
+        "logoimg": ""
       },
       "version": "1.0.0",
       "icon": "dark_mode",
@@ -2005,7 +2006,7 @@
       "category": "contact",
       "id": "k9ct01",
       "desing": {
-        "color": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-text, #1b1b1b)",
         "name": {
           "tr": "Bize ulaşın",
           "en": "Contact us",
@@ -3733,7 +3734,7 @@
       "name": "Değer Yapışkan Yığın — kaydırdıkça üst üste binen kartlar",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -3851,7 +3852,7 @@
       "name": "Değer Yapışkan Yığın — kaydırdıkça üst üste binen kartlar",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -4139,7 +4140,7 @@
       "name": "SSS Kart Izgara — her soru açık bir kart",
       "desing": {
         "max": "900px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
         "accentText": "var(--mx-site-primary-contrast, #ffffff)",
@@ -4269,7 +4270,7 @@
       "local": "body",
       "desing": {
         "img": "hukuk-buro-2.webp",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "name": {
           "tr": "Kaya Hukuk Bürosu",
           "en": "Kaya Law Office",
@@ -4747,59 +4748,81 @@
         },
         "yuvarlak": "28px",
         "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
-        "color": "var(--mx-site-text, #111318)"
+        "color": "var(--mx-site-text, #111318)",
+        "cardbg": "var(--mx-site-surface, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "titlecolor": "var(--mx-site-text, #1b1b1b)",
+        "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
+        "badge": {
+          "tr": "Avukatlar",
+          "en": "Lawyers",
+          "ar": "المحامون"
+        },
+        "title": {
+          "tr": "Büronun avukatları",
+          "en": "The office’s lawyers",
+          "ar": "محامو المكتب"
+        },
+        "description": {
+          "tr": "Kurgusal örnek kadro; fotoğraf kullanılmamıştır.",
+          "en": "A fictional sample team; no photographs are used.",
+          "ar": "فريق افتراضي للعرض؛ دون استخدام صور."
+        }
       },
       "data": [
         {
-          "ad": {
+          "name": {
             "tr": "Av. Emre Kaya",
             "en": "Atty. Emre Kaya",
             "ar": "المحامي إمري كايا"
           },
-          "unvan": {
+          "role": {
             "tr": "Kurucu avukat · Gaziantep Barosu",
             "en": "Founding lawyer · Gaziantep Bar",
             "ar": "المحامي المؤسس · نقابة غازي عنتاب"
           },
-          "metin": {
+          "bio": {
             "tr": "Sözleşmeler, ticaret ve gayrimenkul alanlarında çalışır.",
             "en": "Works in contracts, commerce and property.",
             "ar": "يعمل في العقود والتجارة والعقارات."
-          }
+          },
+          "img": ""
         },
         {
-          "ad": {
+          "name": {
             "tr": "Av. Zeynep Aydın",
             "en": "Atty. Zeynep Aydin",
             "ar": "المحامية زينب أيدن"
           },
-          "unvan": {
+          "role": {
             "tr": "Avukat · Gaziantep Barosu",
             "en": "Lawyer · Gaziantep Bar",
             "ar": "محامية · نقابة غازي عنتاب"
           },
-          "metin": {
+          "bio": {
             "tr": "Aile ve miras hukuku dosyalarını yürütür.",
             "en": "Handles family and inheritance files.",
             "ar": "تتولى ملفات الأسرة والميراث."
-          }
+          },
+          "img": ""
         },
         {
-          "ad": {
+          "name": {
             "tr": "Av. Mert Çelik",
             "en": "Atty. Mert Celik",
             "ar": "المحامي مرت تشيليك"
           },
-          "unvan": {
+          "role": {
             "tr": "Avukat · Gaziantep Barosu",
             "en": "Lawyer · Gaziantep Bar",
             "ar": "محامٍ · نقابة غازي عنتاب"
           },
-          "metin": {
+          "bio": {
             "tr": "İş ve tüketici hukuku dosyalarında görev alır.",
             "en": "Takes part in employment and consumer law files.",
             "ar": "يشارك في ملفات قانون العمل والمستهلك."
-          }
+          },
+          "img": ""
         }
       ],
       "category": "team",
@@ -5565,7 +5588,7 @@
       "local": "body",
       "desing": {
         "img": "hukuk-kitaplik.webp",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "name": {
           "tr": "Bilgilendirme amaçlı site",
           "en": "An information-only site",
